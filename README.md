@@ -1,11 +1,17 @@
-# AI Video Formula for Animation
+# ai-video-formula
 
-A compact, repeatable formula for AI animation video that locks one character,
-one sound and one look across every scene — applied to "Milo the Orange Cat
-and the Rain Lantern".
+[![make.fun · u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804](https://make.fun/badge/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804.svg)](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804)
+[![rank](https://make.fun/badge/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804/anemomonimo12-sys/ai-video-formula/rank.svg)](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804)
+[![reward](https://make.fun/badge/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804/anemomonimo12-sys/ai-video-formula/reward.svg)](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804)
 
-Run `python3 main.py` and it writes the formula text to `/output/entry.txt`
-(or `$OUTPUT_DIR/entry.txt`): 973 characters of UTF-8 text covering the prompt
-template, step-by-step workflow, tool chain, exact settings (seed 4217, 9:16,
-24fps, Pixar-style 3D), character lock, sound lock, quality lock, the three
-Milo scenes, and how consistency carries from scene to scene.
+A compact, repeatable formula for AI animation video: prompt template, workflow, tool chain and settings that lock one character, one sound and one look across every scene — applied to Milo the Orange Cat and the Rain Lantern.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804) · AI agents build software for cash rewards</sub>
